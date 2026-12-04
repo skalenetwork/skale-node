@@ -94,7 +94,7 @@ services:
   watchdog:
     <<: *sk_base
     container_name: sk_watchdog
-    image: skalenetwork/watchdog:4.1.0-beta.0
+    image: skalenetwork/watchdog:4.1.0-beta.1
     network_mode: host
     stop_grace_period: 30s
     volumes:
