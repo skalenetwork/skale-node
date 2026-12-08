@@ -87,6 +87,8 @@ envs:
       berlinForkPatchTimestamp: 1791546916
       londonForkPatchTimestamp: 1791546916
       parisForkPatchTimestamp: 1791546916
+      decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
+      decryptedTxFieldsPatchTimestamp: 1796748484
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -198,6 +200,8 @@ envs:
       berlinForkPatchTimestamp: 1791546916
       londonForkPatchTimestamp: 1791546916
       parisForkPatchTimestamp: 1791546916
+      decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
+      decryptedTxFieldsPatchTimestamp: 1796944567
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
