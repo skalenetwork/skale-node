@@ -96,8 +96,8 @@ envs:
       singleStateCommitPerBlockPatchTimestamp: 1785150041
       contractCreationReadOnlyPatchTimestamp: 1785150041
       berlinForkPatchTimestamp: 1787225516
-      londonForkPatchTimestamp: 1792059996
-      parisForkPatchTimestamp: 1792059996
+      londonForkPatchTimestamp: 1793019316
+      parisForkPatchTimestamp: 1793019316
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -108,6 +108,21 @@ envs:
         after: 900
 
     schain_cmd: ["-v 2", "--aa no"]
+
+    nginx:
+      rpc_proxy_timestamp: 0
+      njs: true
+      limits:
+        per_client_rps: 1000
+        burst: 200
+        per_client_sustained_rps: 600
+        sustained_burst: 24000
+        global_rps: 5000
+        global_burst: 2000
+        conn_per_client: 64
+        max_batch: 128
+        heavy_rps: 100
+        ban_s: 10
 
     node:
       common:
@@ -204,8 +219,8 @@ envs:
       singleStateCommitPerBlockPatchTimestamp: 1780572541
       contractCreationReadOnlyPatchTimestamp: 1780572541
       berlinForkPatchTimestamp: 1787225516
-      londonForkPatchTimestamp: 1790939516
-      parisForkPatchTimestamp: 1790939516
+      londonForkPatchTimestamp: 1791460516
+      parisForkPatchTimestamp: 1791460516
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -217,6 +232,21 @@ envs:
         after: 900
 
     schain_cmd: ["-v 2", "--aa no"]
+
+    nginx:
+      rpc_proxy_timestamp: 0
+      njs: true
+      limits:
+        per_client_rps: 1000
+        burst: 200
+        per_client_sustained_rps: 600
+        sustained_burst: 24000
+        global_rps: 5000
+        global_burst: 2000
+        conn_per_client: 64
+        max_batch: 128
+        heavy_rps: 100
+        ban_s: 10
 
     node:
       common:
@@ -315,8 +345,8 @@ envs:
       singleStateCommitPerBlockPatchTimestamp: 1776781225
       contractCreationReadOnlyPatchTimestamp: 1776781225
       berlinForkPatchTimestamp: 1787225516
-      londonForkPatchTimestamp: 1790939516
-      parisForkPatchTimestamp: 1790939516
+      londonForkPatchTimestamp: 1791460516
+      parisForkPatchTimestamp: 1791460516
       snapshotIntervalSec: 3600
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -328,6 +358,21 @@ envs:
         after: 900
 
     schain_cmd: ["-v 2", "--aa no"]
+
+    nginx:
+      rpc_proxy_timestamp: 0
+      njs: true
+      limits:
+        per_client_rps: 1000
+        burst: 200
+        per_client_sustained_rps: 600
+        sustained_burst: 24000
+        global_rps: 5000
+        global_burst: 2000
+        conn_per_client: 64
+        max_batch: 128
+        heavy_rps: 100
+        ban_s: 10
 
     node:
       common:
@@ -426,8 +471,8 @@ envs:
       singleStateCommitPerBlockPatchTimestamp: 1777415467
       contractCreationReadOnlyPatchTimestamp: 1777415467
       berlinForkPatchTimestamp: 1787225516
-      londonForkPatchTimestamp: 1790939516
-      parisForkPatchTimestamp: 1790939516
+      londonForkPatchTimestamp: 1791460516
+      parisForkPatchTimestamp: 1791460516
       snapshotIntervalSec: 3600
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -440,6 +485,21 @@ envs:
 
     schain_cmd:
       ["-v 3", "--web3-trace", "--enable-debug-behavior-apis", "--aa no"]
+
+    nginx:
+      rpc_proxy_timestamp: 0
+      njs: true
+      limits:
+        per_client_rps: 1000
+        burst: 200
+        per_client_sustained_rps: 600
+        sustained_burst: 24000
+        global_rps: 5000
+        global_burst: 2000
+        conn_per_client: 64
+        max_batch: 128
+        heavy_rps: 100
+        ban_s: 10
 
     node:
       common:
