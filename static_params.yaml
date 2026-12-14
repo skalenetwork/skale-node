@@ -84,9 +84,9 @@ envs:
       singleStateCommitPerBlockPatchTimestamp: 1775729001
       contractCreationReadOnlyPatchTimestamp: 1775729001
       bite2PatchTimestamp: 1775729001
-      berlinForkPatchTimestamp: 1791546916
-      londonForkPatchTimestamp: 1791546916
-      parisForkPatchTimestamp: 1791546916
+      berlinForkPatchTimestamp: 1785150071
+      londonForkPatchTimestamp: 1791805516
+      parisForkPatchTimestamp: 1791805516
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
       decryptedTxFieldsPatchTimestamp: 1797509576
       snapshotIntervalSec: 86400
