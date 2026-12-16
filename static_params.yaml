@@ -88,7 +88,7 @@ envs:
       londonForkPatchTimestamp: 1791805516
       parisForkPatchTimestamp: 1791805516
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
-      decryptedTxFieldsPatchTimestamp: 1797509576
+      decryptedTxFieldsPatchTimestamp: 1797938535
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
