@@ -441,7 +441,7 @@ envs:
       berlinForkPatchTimestamp: 1783531290
       londonForkPatchTimestamp: 1790783700
       parisForkPatchTimestamp: 1790783700
-      MlDsaPrecompilePatch: 1797620933
+      mlDsaPrecompilePatchTimestamp: 1797624533
       decryptedTxFieldsLegacyStartPatchTimestamp: 1795527878
       decryptedTxFieldsPatchTimestamp: 1795629912
       snapshotIntervalSec: 900
