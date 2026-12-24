@@ -89,6 +89,7 @@ envs:
       parisForkPatchTimestamp: 1791546916
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
       decryptedTxFieldsPatchTimestamp: 1797419767
+      mlDsaPrecompilePatchTimestamp: 1798543623
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -202,7 +203,7 @@ envs:
       parisForkPatchTimestamp: 1791546916
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
       decryptedTxFieldsPatchTimestamp: 1796987767
-      mlDsaPrecompilePatchTimestamp: 1798458931
+      mlDsaPrecompilePatchTimestamp: 1798543623
       snapshotIntervalSec: 86400
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -317,7 +318,7 @@ envs:
       parisForkPatchTimestamp: 1791546916
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
       decryptedTxFieldsPatchTimestamp: 1796987767
-      mlDsaPrecompilePatchTimestamp: 1798458931
+      mlDsaPrecompilePatchTimestamp: 1798543623
       snapshotIntervalSec: 3600
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
@@ -432,7 +433,7 @@ envs:
       parisForkPatchTimestamp: 1791546916
       decryptedTxFieldsLegacyStartPatchTimestamp: 1781740800
       decryptedTxFieldsPatchTimestamp: 1796987767
-      mlDsaPrecompilePatchTimestamp: 1798458931
+      mlDsaPrecompilePatchTimestamp: 1798543623
       snapshotIntervalSec: 3600
       emptyBlockIntervalMs: 10000
       snapshotDownloadTimeout: 18000
